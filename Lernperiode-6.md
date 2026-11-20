@@ -133,24 +133,23 @@ Er besteht aus drei Teilen:
 
 Der Algorithmus geht systematisch und zuerst horizontal durch alle Zellen und dann von denen aus zu den verbundenen Zellen.
 
-Der Plan zur Implementierung steht, in Form eines Pseudocodes, der den Algorithmus Schritt für Schritt spezifisch für meine Labyrinth-Anwendung beschreibt.
+Der Plan zur Implementierung steht in Form eines Pseudocodes, der den Algorithmus Schritt für Schritt spezifisch für meine Labyrinth-Anwendung beschreibt.
 
 ### Planung 20.11.2026
 
-- [ ] Implementierung des Algorithmus nach dem Plan vom letzten Mal
+- [x] Implementierung des Algorithmus nach dem Plan vom letzten Mal
 - [ ] Unit-Test für ein lösbares Labyrinth, bei dem eine Liste mit dem Pfad zurückgegeben wird
 - [ ] Unit-Test für ein unlösbares Labyrinth, bei dem null zurückgegeben wird
 
 #### Tagesreflexion
 
-...Ihr Text...
-
+Heute habe ich die Implementierung des Algorithmus abgeschlossen. Ich brauchte nochmals Zeit, um meinen Plan von vor zwei Wochen zu verstehen. Ich habe die Methode und ihren Unit-Test ebenfalls geändert, damit die Aussenwände nicht mit ausgelesen werden. Das Testing der Algorithmus-Methode ist noch Work in Progress.
 
 ### Planung 27.11.2026
 
-- [ ] ...Ihr Text...
-- [ ] ...Ihr Text...
-- [ ] ...Ihr Text...
+- [ ] Unit-Test für ein lösbares Labyrinth, bei dem eine Liste mit dem Pfad zurückgegeben wird
+- [ ] Unit-Test für ein unlösbares Labyrinth, bei dem null zurückgegeben wird
+- [ ] Eine Methode zum Ausgeben des Labyrinths in der Konsole
 
 
 #### Tagesreflexion
