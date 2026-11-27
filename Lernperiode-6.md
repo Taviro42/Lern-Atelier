@@ -154,14 +154,15 @@ Heute habe ich die Implementierung des Algorithmus abgeschlossen. Ich brauchte n
 
 #### Tagesreflexion
 
-...Ihr Text...
+Heute habe ich nicht am Projekt gearbeitet, sondern die Zeit für Arbeiten in anderen Modulen genutzt. Deshalb sind die geplanten Arbeitspakete noch offen. SolveBfs() ist noch nicht fertig: Es gibt erst die Queue und den Startpunkt. Die Schleife, die Prüfung der Nachbarn und das Zurückbauen des Pfads fehlen noch. Die Unit-Tests kann ich erst schreiben, wenn die Methode fertig ist. Deshalb plane ich für nächstes Mal zuerst den Abschluss von SolveBfs() ein und schiebe die Ausgabe-Methode nach hinten.
 
 
 ### Planung 04.12.2026
 
-- [ ] ...Ihr Text...
-- [ ] ...Ihr Text...
-- [ ] ...Ihr Text...
+- [ ] SolveBfs() fertigstellen: While-Schleife mit Prüfung der Nachbarn (Rand, Wand, Visited) und Came-from-Liste
+- [ ] Den Pfad über die Came-from-Liste zurückbauen und zurückgeben, null wenn E nicht erreicht wird
+- [ ] Unit-Test für maze1: SolveBfs() gibt einen Pfad mit 13 Zellen zurück
+- [ ] Unit-Test für maze3 (unlösbar): SolveBfs() gibt null zurück
 
 
 #### Tagesreflexion
