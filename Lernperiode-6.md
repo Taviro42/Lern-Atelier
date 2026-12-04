@@ -159,22 +159,22 @@ Heute habe ich nicht am Projekt gearbeitet, sondern die Zeit für Arbeiten in an
 
 ### Planung 04.12.2026
 
-- [ ] SolveBfs() fertigstellen: While-Schleife mit Prüfung der Nachbarn (Rand, Wand, Visited) und Came-from-Liste
-- [ ] Den Pfad über die Came-from-Liste zurückbauen und zurückgeben, null wenn E nicht erreicht wird
+- [x] SolveBfs() fertigstellen: While-Schleife mit Prüfung der Nachbarn (Rand, Wand, Visited) und Came-from-Liste
+- [x] Den Pfad über die Came-from-Liste zurückbauen und zurückgeben, null wenn E nicht erreicht wird
 - [ ] Unit-Test für maze1: SolveBfs() gibt einen Pfad mit 13 Zellen zurück
 - [ ] Unit-Test für maze3 (unlösbar): SolveBfs() gibt null zurück
 
 
 #### Tagesreflexion
 
-...Ihr Text...
+SolveBfs() ist fertig, hat aber die ganze Zeit gebraucht. Die Methode war viel grösser und schwieriger zu verstehen, als ich gedacht hatte. Vor allem das Zurückbauen des Pfads über die Came-from-Liste habe ich lange nicht verstanden. Ich habe mir deshalb mehrmals von der KI erklären lassen, wie die Teile zusammenspielen. Das widerspricht etwas meinem Ziel, weniger KI zu nutzen, aber den Code habe ich selbst geschrieben. Ich merke, dass ich mich mit dem Projekt etwas überschätzt habe. Für die letzten zwei Termine plane ich deshalb kleinere Schritte und konzentriere mich auf die wichtigsten Ziele.
 
 
 ### Planung 11.12.2026
 
-- [ ] ...Ihr Text...
-- [ ] ...Ihr Text...
-- [ ] ...Ihr Text...
+- [ ] Unit-Test für maze1: SolveBfs() gibt einen Pfad mit 13 Zellen zurück
+- [ ] Unit-Test für maze3 (unlösbar): SolveBfs() gibt null zurück
+- [ ] Eine Methode, die das Labyrinth mit dem markierten Pfad und der Weglänge in der Konsole ausgibt
 
 
 #### Tagesreflexion
