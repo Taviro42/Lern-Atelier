@@ -172,22 +172,20 @@ SolveBfs() ist fertig, hat aber die ganze Zeit gebraucht. Die Methode war viel g
 
 ### Planung 11.12.2026
 
-- [ ] Unit-Test für maze1: SolveBfs() gibt einen Pfad mit 13 Zellen zurück
-- [ ] Unit-Test für maze3 (unlösbar): SolveBfs() gibt null zurück
-- [ ] Eine Methode, die das Labyrinth mit dem markierten Pfad und der Weglänge in der Konsole ausgibt
-
+- [x] Brainstorming zu einem neuen Projekt: Native overlay auf linux (wayland)
+- [x] Über Tools, Sprachen, etc. entscheiden die für das Projekt nutze
+- [ ] Anfangen mit einem simplen Projekt in QML Quickshell
 
 #### Tagesreflexion
 
-...Ihr Text...
+Heute habe ich nicht am Maze-Solver gearbeitet, sondern ein neues Projekt geplant: ein eigenes Tool zum Auswählen eines Bildschirmbereichs, ähnlich wie das Snipping Tool, als Overlay unter Wayland. Eigentlich wollte ich das Backend in C# schreiben. Dabei habe ich gelernt, dass C# nicht direkt im QML von Quickshell laufen kann, sondern nur als separater Prozess. Deshalb nehme ich vorerst Python als Backend und baue es so auf, dass ein späterer Wechsel zu PySide6 wenig Aufwand ist. Ein Referenzprojekt, das ich gefunden habe, ist vermutlich grösstenteils KI-generiert, darum nutze ich es nur als Hinweis. Die Recherche hat die ganze Zeit gebraucht, mit dem Programmieren habe ich noch nicht angefangen.
 
 
 ### Planung 18.12.2026
 
-- [ ] ...Ihr Text...
-- [ ] ...Ihr Text...
-- [ ] ...Ihr Text...
-
+- [ ] Unit-Test für maze1: SolveBfs() gibt einen Pfad mit 13 Zellen zurück
+- [ ] Unit-Test für maze3 (unlösbar): SolveBfs() gibt null zurück
+- [ ] Eine Methode, die das Labyrinth mit dem markierten Pfad und der Weglänge in der Konsole ausgibt
 
 #### Tagesreflexion
 
