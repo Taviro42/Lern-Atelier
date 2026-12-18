@@ -172,9 +172,9 @@ SolveBfs() ist fertig, hat aber die ganze Zeit gebraucht. Die Methode war viel g
 
 ### Planung 11.12.2026
 
-- [x] Brainstorming zu einem neuen Projekt: Native overlay auf linux (wayland)
-- [x] Über Tools, Sprachen, etc. entscheiden die für das Projekt nutze
-- [ ] Anfangen mit einem simplen Projekt in QML Quickshell
+- [x] Brainstorming zu einem neuen Projekt: natives Overlay unter Linux (Wayland)
+- [x] Über Tools, Sprachen usw. entscheiden, die ich für das Projekt nutze
+- [ ] Mit einem einfachen Projekt in QML (Quickshell) anfangen
 
 #### Tagesreflexion
 
@@ -189,8 +189,7 @@ Heute habe ich nicht am Maze-Solver gearbeitet, sondern ein neues Projekt geplan
 
 #### Tagesreflexion
 
-...Ihr Text...
-
+Heute habe ich ebenfalls am neuen Projekt vom letzten Mal weitergearbeitet. Ich habe vor allem die Dokumentation und den Code des Referenzprojekts gelesen und mir selbst Übungsprobleme gestellt. Auch am Maze-Solver habe ich gearbeitet, bin aber noch nicht ganz fertig. Ich habe vor, ihn in den Ferien fertigzustellen. Es ist nur noch etwa eine Stunde Arbeit, deshalb denke ich trotzdem, dass ich gut vorangekommen bin.
 
 <!--
 Fügen Sie hier die weiteren Tage der Lernperiode ein.
@@ -205,4 +204,10 @@ Zukunft mit aus dieser Lernperiode?
 Umfang: 100 - 200 Wörter (ungefähr 6 - 12 Sätze)
 -->
 
-...Ihr Text...
+Mein Ziel war ein funktionierender Maze-Solver mit einer selbst geschriebenen Breitensuche. Das Einlesen der Labyrinthe und die Methode SolveBfs() sind fertig, es fehlen aber noch die Unit-Tests für den Algorithmus und die Ausgabe in der Konsole. Ganz erreicht habe ich mein Ziel also nicht, ich möchte das Projekt aber in den Ferien abschliessen.
+
+Die Zeit für die einzelnen Arbeitspakete konnte ich diesmal gut abschätzen. Wenn etwas länger gedauert hat, habe ich die Planung für den nächsten Termin angepasst.
+
+Das Projekt selbst war aber etwas zu schwierig für mich. Vor allem SolveBfs() und das Zurückbauen des Pfads haben viel mehr Zeit gebraucht als gedacht. Den Code habe ich selbst geschrieben, für Erklärungen habe ich aber ab und zu KI genutzt. Mein grösstes Lernresultat ist, dass ich jetzt verstehe, wie die Breitensuche funktioniert und warum sie den kürzesten Weg findet.
+
+Für die Zukunft nehme ich mit, dass es schlau wäre, an mehreren verschiedenen Projekten zu arbeiten. So hätte ich jeden Tag eine Auswahl und würde nicht die Motivation verlieren, wenn ich bei einem Projekt nicht weiterkomme. Mit dem Overlay-Projekt habe ich gegen Ende schon damit angefangen.
